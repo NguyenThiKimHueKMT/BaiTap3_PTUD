@@ -104,7 +104,7 @@ Bước 4: Cài đặt Token
 <img width="780" height="822" alt="image" src="https://github.com/user-attachments/assets/8bd264c1-6f71-4821-9f16-6b1fb2c14d98" />
 
 9. Kiểm tra   
-- Truy cập: ‘wp.huek58.io.vn`  
+- Truy cập: https://wp.huek58.io.vn/
 <img width="780" height="413" alt="image" src="https://github.com/user-attachments/assets/39ccb8cf-07f8-4899-a656-743b0c2460a6" />
 
 <img width="780" height="411" alt="image" src="https://github.com/user-attachments/assets/c7687d1a-f198-4251-9918-a764dc1b9e51" />
